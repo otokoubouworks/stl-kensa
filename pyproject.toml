@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "stl-kensa"
-version = "0.2.1"
+version = "0.2.2"
 description = "Check an STL file before printing: watertight, orientation, and pass/fail against requested dimensions"
 readme = "README.md"
 requires-python = ">=3.9"
